@@ -1,0 +1,39 @@
+version: 1
+
+project:
+  root: .
+  build_config: lzc-build.yml
+  package_file: package.yml
+  output: dist/calends.lpk
+  target_arch: amd64
+
+update:
+  strategy: publish
+  allow_downgrade: false
+  version_source:
+    type: image
+    image: calends
+
+build:
+  run_buildscript: false
+
+images:
+  - id: calends
+    target: service
+    service: calends
+    source: ghcr.io/imetn/calends
+    channel: stable
+    tag_regex: '^\d+\.\d+\.\d+$'
+    delivery:
+      mode: direct
+
+stores:
+  official:
+    enabled: false
+  private:
+    # 完成微服私有商店首次初始化并配置仓库 Secret（APPSTORE_URL / APPSTORE_TOKEN）后，
+    # 将此处 enabled 改为 true 即可在每次自动发版后同步推送到微服私有商店。
+    enabled: false
+    skip_if_version_exists: true
+    name: Calends 订阅账本
+    summary: 自托管订阅账本与续费提醒，支持复杂账期、拼车分摊、预充值余额与原生 MCP 接口。

@@ -1,0 +1,18 @@
+package: community.lazycat.app.calends
+version: 1.82.0
+name: Calends
+description: Self-hosted subscription charges, shared payments, and prepaid balances tracker with built-in MCP and multi-channel renewal reminders.
+author: imetn (LazyCat packaging by shiery)
+license: MIT
+homepage: https://github.com/imetn/calends
+min_os_version: 1.5.0
+locales:
+  zh-CN:
+    name: Calends 订阅账本
+    description: 自托管订阅账本与续费提醒，支持复杂账期、拼车分摊、预充值余额、Wallos 备份导入、多渠道中文通知及原生 MCP 接口。
+  en-US:
+    name: Calends
+    description: Self-hosted subscription charges, shared payments, and prepaid balances tracker with built-in MCP and multi-channel renewal reminders.
+permissions:
+  required:
+    - net.internet
