@@ -1,5 +1,5 @@
 package: community.lazycat.app.calends
-version: 1.82.0
+version: 1.84.0
 name: Calends
 description: Self-hosted subscription charges, shared payments, and prepaid balances tracker with built-in MCP and multi-channel renewal reminders.
 author: imetn (LazyCat packaging by shiery)
